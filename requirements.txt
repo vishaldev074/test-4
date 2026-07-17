@@ -1,0 +1,7 @@
+streamlit
+moviepy==1.0.3
+Pillow
+numpy
+gTTS
+pydub
+opencv-python-headless
